@@ -10,8 +10,8 @@ In our project, we use long-lived access token and this token we must regenerate
 
 Use the next step to regenerate access token:
 
-1. generate short-lived access token on the <a href="https://developers.facebook.com/tools/explorer">Graph API Explorer</a> choose your application and click on the** Get Access Token**.
+1. generate short-lived access token on the <a href="https://developers.facebook.com/tools/explorer">Graph API Explorer</a> choose your application and click on the **Get Access Token**.
 
-2. generate long-lived access token on <a href="https://developers.facebook.com/tools/debug/accesstoken/">Access Token Debugger</a>  tool  click on the** Extend Access Token**.
+2. generate long-lived access token on <a href="https://developers.facebook.com/tools/debug/accesstoken/">Access Token Debugger</a>  tool  click on the **Extend Access Token**.
 
 Facebook's official SDKs manage the lifetime of tokens When using the SDK will handle making sure that tokens are refreshed before they expire.
